@@ -1,0 +1,22 @@
+{
+  "name": "موسوعة الدعاة",
+  "short_name": "موسوعة الدعاة",
+  "description": "3,708 خطبة ومحاضرة ودرس لثمانية من الدعاة في مكان واحد — بث مباشر وتنزيل للاستماع من غير نت، بلا حساب وبلا إعلانات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f5ee",
+  "theme_color": "#145335",
+  "categories": ["education", "lifestyle", "books"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
